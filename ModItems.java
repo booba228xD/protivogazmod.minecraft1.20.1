@@ -13,7 +13,6 @@ public class ModItems {
     public static final DeferredRegister<Item> ITEMS =
             DeferredRegister.create(ForgeRegistries.ITEMS, ProtivogazMod.MODID);
 
-    /** 14 противогазов. id совпадает с именем текстуры иконки и текстуры на голове. */
     public static final String[] MASK_IDS = {
             "gp5", "gp4u", "gp7", "pmk1", "pmk2", "pbf_homyak", "pmg_nerekhta",
             "shms", "prv_u", "pmg2", "mm1", "ppm88", "pdf_d", "ip4m"
@@ -36,6 +35,7 @@ public class ModItems {
     public static final RegistryObject<Item> PU2_CARTRIDGE = ITEMS.register("pu2_cartridge",
             () -> new Item(new Item.Properties()));
 
+    // Предмет-блок гермодвери. Ссылается на ModBlocks.HERMODOOR (поле существует).
     public static final RegistryObject<Item> HERMODOOR = ITEMS.register("hermodoor",
             () -> new BlockItem(ModBlocks.HERMODOOR.get(), new Item.Properties()));
 }
